@@ -1,9 +1,27 @@
+Running test372983Families
+Both checkpoint systems, eight witnesses and all three sharp thresholds pass.
+All 48 rows, the two restored six-step loops and each phase transition pass.
+Phase 0 A [6,23,43,43,23,6,0] B [3,16,32,42,32,16,3] Q [9,39,75,85,55,22,3] variance 113/72
+Phase 4 A [6,26,40,40,26,6,0] B [2,18,32,40,32,18,2] Q [8,44,72,80,58,24,2] variance 77/48
+Phase 6 A [4,24,44,44,24,4,0] B [0,20,24,56,24,20,0] Q [4,44,68,100,48,24,0] variance 197/144
+Phase 7 A [8,20,44,44,20,8,0] B [0,16,36,40,36,16,0] Q [8,36,80,84,56,24,0] variance 209/144
+Exact prefix histograms agree with direct recursions up to 250000
+Exact counts for original seed at 100000000000000000000000000000000000000000000000000000000000000000000000987654321 in bins -2 through 4:
+[3124999999999999999999999999999999999995000000000000000000000000000000000000001,13541666666666666666666666666666666666664583333333333333333333333333333333333328,26041666666666666666666666666666666666669166666666666666666666666666667160493831,29513888888888888888888888888888888888887777777777777777777777777777778271604942,19097222222222222222222222222222222222226527777777777777777777777777777777777774,7638888888888888888888888888888888888888611111111111111111111111111111111111113,1041666666666666666666666666666666666668333333333333333333333333333333333333332]
+Running test372983Power
+346 trajectories, ceiling invariant and threshold checks passed.
+3456 large windows per test type passed (triple, pair and single).
+Running test372983SquareOrder
+4500 prescribed triples and high-value recursions passed.
+Three long constant windows reached their exact predicted boundary.
+Running test382822
 2000000 direct terms = block formula, all inverse and fixed point tests passed.
 First 10000 terms agree with the OEIS A382822 snapshot.
 Odd fixed points: [1, 3]
 First 15 even fixed points: [2, 4, 20, 38, 40, 44, 58, 74, 76, 86, 88, 92, 106, 118, 146]
 Longest observed even run: 20
 Both infinite fixed point families checked through j=500.
+Running count382822
 Both binomial formulas agree with the 201-entry OEIS A098482 snapshot.
 Fixed points up to 250000 by recurrence and digit DP: 14245
 A098482 identity verified for N=3 through N=256.
@@ -15,6 +33,7 @@ n | Fixed points below 2^n | Ratio to 2^n/sqrt(6*pi*n)
 64 | 534568334540723708 | 1.006523816
 128 | 6950193138585874519945813934678736978 | 1.003258793
 256 | 1669609978966983834000136106093170622073385989839029438897046863076139879104 | 1.001628529
+Running test372983
 Finite certificate for all 46 rows from 2 through 47 verified.
 48 cycles preserve the three previous terms and the running record.
 First 10000 terms agree with the A372983 reference table fingerprint.
@@ -22,4 +41,5 @@ Direct recurrence and formula agree through index 2000000
 First lower and upper equality (index, value): (66, 6) (24, 8)
 No record increase by more than one from n=4 onward.
 Additional large and boundary cases passed.
+Running test_division
 760 multiplier pairs, an incommensurate-growth example and a return on one ray passed.

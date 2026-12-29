@@ -3,6 +3,9 @@ import A382822Series
 import A382822Limit
 import GreedyDivision
 import A372983Main
+import A372983OrderMain
+import A372983Four
+import A372983Moments
 
 /-!
 Theorems about OEIS A382822 and A372983. Importing this module brings
@@ -19,3 +22,8 @@ all proofs into one environment. The comments and tests are not premises.
 #check A372983.integer_bounds
 #check A372983.asymptotic
 #check A372983.record_step
+
+#check A372983.Order.arbitrary_starts
+#check A372983.Distribution.weit_alles
+#check A372983.Distribution.familie_voll
+#check A372983.Distribution.genau_vier

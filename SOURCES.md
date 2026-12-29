@@ -31,6 +31,14 @@ The proof establishes the row pattern on square intervals by induction, includin
 
 Related entries include [A372982](https://oeis.org/A372982) and [A372984](https://oeis.org/A372984) with other initial data. [A372985](https://oeis.org/A372985) uses a second-order rule and has a related bound in a comment by Robert Israel. The [J. OEIS implementation of A372983](https://github.com/archmageirvine/joeis/blob/ca0a1305957e4ad5b71a9eb71cef8bd1068b5c4f/src/irvine/oeis/a372/A372983.java) computes terms of the sequence.
 
+### Scope of the extension to other triples
+
+The two questions above concern $(1,2,4)$ alone. We asked what survives under changes to those three numbers. The [classification and error laws](docs/InitialValues.md) and [growth theorem](A372983OrderMain.lean) are extensions developed in this project. They are not additional problems attributed to Greathouse. The starting triples for A372982 and A372984 give useful cross-checks because the recurrence is identical. None of the three entries requires the classification of an infinite set of triples.
+
+* A. Cima, A. Gasull and V. Mañosa, [Dynamics of the third order Lyness' difference equation](https://arxiv.org/abs/math/0612407), §1.2. The autonomous real recurrence has a related invariant. [GeneralEnergy](A372983GeneralEnergy.lean) uses an increment estimate for a varying parameter with integer rounding. The floor and the index dependence are essential differences.
+* The arbitrary-start theorem quantifies over functions taking values in the natural numbers, including zero, with the displayed recurrence at every index starting at four. The eight-tail result instead needs positive starting values and the stated inequalities. The proof gives a specific [outside example](A372983Extended.lean) showing why the number 551 cannot be used for every triple.
+* Searches for the extension included the three sequence identifiers, nonautonomous and rounded Lyness recurrences, the normalized error, growth order, and other initial conditions. We checked indexed sources up to 29 December 2026. A search result for a program computing terms alone would not resolve the infinite statements.
+
 ## Search limits
 
 The searches used the identifiers, nearby sequences, initial terms, recurrence fragments, names, and alternate descriptions such as greedy permutations, multiplying-dividing sequences, digit-sum differences, record increments and square-root bounds. They included OEIS and its history, GitHub code, repositories, commits, issues and pull requests, Left to Solve, Palomar, MathOverflow, arXiv, Zenodo and bibliographic search services. Searches on GitHub found incidental fragments of longer identifiers in Lean files. No earlier complete answer to the two exact sets of questions was identified in the sources checked.
@@ -39,7 +47,8 @@ Direct Google Scholar searches were blocked. Indexes have coverage and timing ga
 
 ## Contributions
 
-* **Jonathan Radeck** initiated the project, specified the research objective, requested comparisons with competing work, counterexample searches, independent checks and full Lean verification, and authorized publication under [JonRad2001](https://github.com/JonRad2001).
-* **OpenAI Codex (GPT-6.3 Astra)** coordinated the mathematical work, developed the proofs, wrote the Lean formalizations, tests and exposition, and performed additional source and reproducibility checks.
-* **Claude Opus** agents independently checked the greedy rules and the fixed-point results, provided alternative arguments and identified related literature. **Gemini Neon** agents cross-checked the recurrence, record argument and sources. These were AI reviews.
+* **Jonathan Radeck** initiated and funded the project and chose to run several AI systems in parallel. He changed the selection criterion from prize value to independently checkable progress on published questions. He required searches for earlier answers and counterexamples, independent criticism, complete Lean proofs and an explicit separation of proof checking from scientific priority. He approved public release and is the maintainer under [JonRad2001](https://github.com/JonRad2001).
+* **OpenAI Codex (GPT-6.3 Astra)** coordinated the technical work, derived the greedy-sequence results, the original record and growth bounds, the initial eight-tail description and the unrestricted square-root bounds, and wrote the corresponding proofs and tests. Codex also assembled the releases, reviewed sources and repeated the formal checks.
+* **Claude Opus** agents independently checked the greedy rules and the fixed-point results, provided alternative arguments and identified related literature. In the extension Claude widened the starting class, gave a counterexample to an overbroad draft statement and developed the Lean proofs of the distribution laws and moments in the `A372983.Distribution` namespace.
+* **Gemini Neon** agents cross-checked the recurrence, record argument, arbitrary-start growth proof and sources. The mathematical cross-checks described here were carried out by AI systems.
 * The original sequences and questions are credited to the contributors named above. The human project lead does not claim to have personally derived or verified each proof by hand. No independent human peer review is claimed.

@@ -1,14 +1,17 @@
 Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+checking A382822
 'A382822.a_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.main' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.one_based_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.every_run_length' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.long_even_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Family
 'A382822Family.a_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822Family.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822Family.main' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822Family.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Blocks
 'A382822.Blocks.next_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Blocks.endpoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Blocks.split_value' depends on axioms: [propext, Quot.sound]
@@ -19,25 +22,35 @@ Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7a
 'A382822.Blocks.block' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Blocks.odd_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Blocks.even_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Domino
 'A382822.Domino.fixed_point_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.balanced_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.a098482_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.fixed_point_count_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Series
 'A382822.Domino.series_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.coeff_a098482' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Domino.fixed_point_count_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Walk
+checking A382822Wallis
 'A382822.Density.balanced_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Scale
+checking A382822Dyadic
 'A382822.Density.tiles_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.dyadic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Prefix
 'A382822.Density.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.count_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Interval
 'A382822.Density.prefix_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.box_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A382822Limit
 'A382822.Density.density' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A382822.Density.fixed_point_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GreedyDivision
 'GreedyDivision.sequence_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GreedyDivision.exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GreedyDivision.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -47,13 +60,16 @@ Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7a
 'GreedyDivision.multiplier_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GreedyDivision.multiplier_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GreedyDivision.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A372983Core
 'A372983.recurrence' depends on axioms: [propext, Quot.sound]
 'A372983.unique' depends on axioms: [propext, Quot.sound]
 'A372983.lift_check' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.repeat_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A372983Rows
 'A372983.row_good' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.boundary_period' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.boundary_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A372983Main
 'A372983.integer_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -61,6 +77,54 @@ Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7a
 'A372983.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.no_record_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A372983.record_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking A372983Trace
+checking A372983Entry
+checking A372983Starts
+checking A372983Tiles
+checking A372983Orbit
+checking A372983Examples
+checking A372983Histogram
+checking A372983Frequency
+checking A372983Law
+checking A372983Short
+checking A372983Sharp
+checking A372983Tail
+checking A372983GeneralLimits
+checking A372983GeneralEnergy
+checking A372983DirectBound
+checking A372983DirectBlock
+checking A372983PowerLocal
+checking A372983PowerClusters
+checking A372983PowerEscape
+checking A372983PowerDegree
+checking A372983OrderPlateau
+checking A372983OrderWindow
+checking A372983OrderStill
+checking A372983OrderApproach
+checking A372983OrderTriple
+checking A372983OrderPair
+checking A372983OrderSpread
+checking A372983OrderRecord
+checking A372983OrderMain
+checking A372983Class
+checking A372983ExtendedIntegral
+checking A372983Criteria
+checking A372983Counts
+checking A372983Extended
+checking A372983Average
+checking A372983Patterns
+checking A372983Lattice
+checking A372983Totals
+checking A372983Cumulative
+checking A372983Bookkeeping
+checking A372983StepDensity
+checking A372983Value
+checking A372983CDF
+checking A372983Table
+checking A372983Measure
+checking A372983Moments
+checking A372983Four
+checking IntegerSequences
 A382822.one_based_permutation : Set.BijOn A382822.oeis {n | 1 ≤ n} {x | 1 ≤ x}
 A382822.every_run_length {b : ℕ → ℕ} (h : A382822.Rule b) (L : ℕ) (hL : 0 < L) :
   ∃ i, b i % 2 = 1 ∧ b (i + 1) = 2 ^ L ∧ (∀ j < L, b (i + 1 + j) % 2 = 0) ∧ b (i + 1 + L) % 2 = 1
@@ -80,7 +144,76 @@ A372983.integer_bounds (n : ℕ) (h : 1 ≤ n) : n.sqrt ≤ A372983.a n + 2 ∧ 
 A372983.asymptotic : Filter.Tendsto (fun n => ↑(A372983.a n) / √↑n) Filter.atTop (nhds 1)
 A372983.record_step (n : ℕ) (hn : 3 < n) (h : ∀ (k : ℕ), 1 ≤ k → k < n → A372983.a k < A372983.a n) :
   ∃ i, 1 ≤ i ∧ i < n ∧ A372983.a n = A372983.a i + 1 ∧ ∀ (k : ℕ), 1 ≤ k → k < n → A372983.a k ≤ A372983.a i
+A372983.Order.arbitrary_starts (f : ℕ → ℕ)
+  (hr : ∀ (n : ℕ), 4 ≤ n → f n = (f (n - 1) + f (n - 2) + n) / (f (n - 3) + 1)) :
+  ∃ C, 1 ≤ C ∧ ∀ᶠ (n : ℕ) in Filter.atTop, √↑n / C ≤ ↑(f n) ∧ ↑(f n) ≤ C * √↑n
+A372983.Distribution.weit_alles {x y z : ℕ} (h : A372983.Distribution.Weit x y z) :
+  (∃! i, ∀ (n : ℕ), 551 ≤ n → A372983.Distribution.seq x y z n = A372983.Distribution.typ i n) ∧
+    (∀ (n : ℕ), 41 ≤ n → ∃ k, 1 ≤ k ∧ k < n ∧ A372983.Distribution.seq x y z n ≤ A372983.Distribution.seq x y z k + 1) ∧
+      (∀ (n : ℕ), 175 ≤ n → ↑n.sqrt - 2 ≤ ↑(A372983.Distribution.seq x y z n)) ∧
+        ∀ (n : ℕ), 196 ≤ n → ↑(A372983.Distribution.seq x y z n) ≤ ↑n.sqrt + 4
+A372983.Distribution.familie_voll {x y z : ℕ} (h : A372983.Distribution.Weit x y z) :
+  ∃! i,
+    (∀ (n : ℕ), 551 ≤ n → A372983.Distribution.seq x y z n = A372983.Distribution.typ i n) ∧
+      (∀ (e : ℤ),
+          Filter.Tendsto (fun N => ↑(A372983.Distribution.anzahl (A372983.Distribution.seq x y z) e N) / ↑N)
+            Filter.atTop (nhds (↑(A372983.Distribution.Q i e) / 288))) ∧
+        ∀ (t : ℝ) (N : ℕ),
+          1 ≤ N →
+            |↑{a ∈ Finset.Icc 1 N | ↑(A372983.Distribution.seq x y z a) - √↑a ≤ t}.card / ↑N -
+                  ∫ (s : ℝ) in Set.Iic t, A372983.Distribution.dichte i s| ≤
+              2300 / √↑N
+A372983.Distribution.genau_vier :
+  {G | ∃ x y z, A372983.Distribution.Zul x y z ∧ A372983.Distribution.Grenz x y z G}.encard = 4 ∧
+    {G | ∃ x y z, A372983.Distribution.Weit x y z ∧ A372983.Distribution.Grenz x y z G}.encard = 4
 replaying IntegerSequences
+replaying A372983Four
+replaying A372983Moments
+replaying A372983Measure
+replaying A372983Table
+replaying A372983CDF
+replaying A372983Value
+replaying A372983StepDensity
+replaying A372983Bookkeeping
+replaying A372983Cumulative
+replaying A372983Totals
+replaying A372983Lattice
+replaying A372983Patterns
+replaying A372983Average
+replaying A372983Extended
+replaying A372983Counts
+replaying A372983Criteria
+replaying A372983ExtendedIntegral
+replaying A372983Class
+replaying A372983OrderMain
+replaying A372983OrderRecord
+replaying A372983OrderSpread
+replaying A372983OrderPair
+replaying A372983OrderTriple
+replaying A372983OrderApproach
+replaying A372983OrderStill
+replaying A372983OrderWindow
+replaying A372983OrderPlateau
+replaying A372983PowerDegree
+replaying A372983PowerEscape
+replaying A372983PowerClusters
+replaying A372983PowerLocal
+replaying A372983DirectBlock
+replaying A372983DirectBound
+replaying A372983GeneralEnergy
+replaying A372983GeneralLimits
+replaying A372983Tail
+replaying A372983Sharp
+replaying A372983Short
+replaying A372983Law
+replaying A372983Frequency
+replaying A372983Histogram
+replaying A372983Examples
+replaying A372983Orbit
+replaying A372983Tiles
+replaying A372983Starts
+replaying A372983Entry
+replaying A372983Trace
 replaying A372983Main
 replaying A372983Rows
 replaying A372983Core

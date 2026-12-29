@@ -56,6 +56,14 @@ The lower bound is attained at $(43+24k)^2$ and the upper bound at $(29+24k)^2-1
 
 [Recurrence and row formula](A372983Core.lean) · [Induction on square intervals](A372983Rows.lean) · [Theorems](A372983Main.lean) · [Deutsche Herleitung](docs/A372983.de.md)
 
+### Other starting values
+
+The same rule can start at **any three nonnegative integers**. Every such sequence has [square-root order](A372983OrderMain.lean). For some $C\ge1$ depending on the starting values, $\sqrt n/C\le a(n)\le C\sqrt n$ for all sufficiently large $n$. The sharper limiting ratio for arbitrary triples is a separate question.
+
+Suppose the first three values $x,y,z$ are positive and $\min(x,z)\le 11y$ and $y\le 7xz$. From index 551 there are **exactly eight different possible tails**. There are still at least nine at index 550. The eight tails give just [four limiting error distributions](A372983Four.lean). For the original sequence the proportion of indices up to $N$ with $a(n)=\lfloor\sqrt n\rfloor$ tends to $25/96$.
+
+[Proof guide, representative triples, sharp thresholds and distributions](docs/InitialValues.md) · [Uniform estimates](A372983Extended.lean) · [Distributional error bound](A372983CDF.lean) · [Moments](A372983Moments.lean)
+
 ## Reproduce the proofs
 
 Use [elan](https://github.com/leanprover/elan), Git and Python 3.11 or newer. The Lean toolchain is 4.33.1. The dependency revisions are fixed by [lake-manifest.json](lake-manifest.json). From the repository root run
@@ -64,10 +72,10 @@ Use [elan](https://github.com/leanprover/elan), Git and Python 3.11 or newer. Th
 lake exe cache get
 lake build
 python3 -B tests/audit.py
-lake env leanchecker -v A382822 A382822Family A382822Blocks A382822Domino A382822Series A382822Walk A382822Wallis A382822Scale A382822Dyadic A382822Prefix A382822Interval A382822Limit GreedyDivision A372983Core A372983Rows A372983Main IntegerSequences
+python3 -B tests/replay.py
 ```
 
-[IntegerSequences.lean](IntegerSequences.lean) imports the proofs in a common environment. The [audit](provenance/lean-audit.txt) queries [62 declarations](provenance/declarations.txt) for their dependencies. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. See the [local kernel replay](provenance/kernel-replay.txt) and the [public check workflow](.github/workflows/check.yml).
+[IntegerSequences.lean](IntegerSequences.lean) imports the proofs in a common environment. The [audit](provenance/lean-audit.txt) queries [443 declarations](provenance/declarations.txt) for their dependencies. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. See the [local kernel replay](provenance/kernel-replay.txt) and the [public check workflow](.github/workflows/check.yml).
 
 Optional independent numerical checks use the Python standard library. The default checks use fingerprints of published tables and require no network connection.
 
@@ -76,12 +84,15 @@ python3 -B tests/test382822.py --terms 2000000
 python3 -B tests/count382822.py
 python3 -B tests/test372983.py --terms 2000000
 python3 -B tests/test_division.py
+python3 -B tests/test372983Families.py
+python3 -B tests/test372983Power.py
+python3 -B tests/test372983SquareOrder.py
 ```
 
-The [recorded results](provenance/numerical-tests.txt) include the first two million terms of each recurrence, 760 parameter pairs and exact counting checks up to $N=256$.
+The [recorded results](provenance/numerical-tests.txt) include the first two million terms of each recurrence, 760 parameter pairs, exact counting checks up to $N=256$, all eight tail labels and 4,500 prescribed local windows.
 
 ## Credit and scope
 
-Jonathan Radeck ([@JonRad2001](https://github.com/JonRad2001)) initiated and directed this project, set the verification criteria and authorized publication. AI agents developed the proofs, wrote the Lean and Python code, checked the literature and reviewed the arguments. The [contribution statement](SOURCES.md#contributions) identifies the systems and roles. The formal checks establish the stated theorems. Neither scientific priority nor an external editorial decision follows from a successful build.
+Jonathan Radeck ([@JonRad2001](https://github.com/JonRad2001)) designed and funded this experiment in AI-assisted mathematics. He set the research priorities, required independent attempts to disprove proposed answers, and chose reproducible Lean verification as the publication standard. He maintains the public project. AI agents developed the proofs, wrote the Lean and Python code, checked the literature and reviewed the arguments. The [contribution statement](SOURCES.md#contributions) identifies the systems and roles. The formal checks establish the stated theorems. Neither scientific priority nor an external editorial decision follows from a successful build.
 
 Source code and original exposition are distributed under [Apache 2.0](LICENSE). The linked publications and OEIS entries retain their own terms.
