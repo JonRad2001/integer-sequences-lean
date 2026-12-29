@@ -1,0 +1,30 @@
+name = "IntegerSequences"
+version = "1.0.0"
+defaultTargets = ["IntegerSequences"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "IntegerSequences"
+roots = [
+  "IntegerSequences",
+  "A382822",
+  "A382822Family",
+  "A382822Blocks",
+  "A382822Domino",
+  "A382822Series",
+  "A382822Walk",
+  "A382822Wallis",
+  "A382822Scale",
+  "A382822Dyadic",
+  "A382822Prefix",
+  "A382822Interval",
+  "A382822Limit",
+  "GreedyDivision",
+  "A372983Core",
+  "A372983Rows",
+  "A372983Main"
+]

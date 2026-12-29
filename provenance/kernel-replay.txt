@@ -1,0 +1,99 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'A382822.a_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.one_based_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.every_run_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.long_even_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822Family.a_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822Family.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822Family.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822Family.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.next_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.endpoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.split_value' depends on axioms: [propext, Quot.sound]
+'A382822.Blocks.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.even_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.odd_power_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.odd_mixed_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.odd_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Blocks.even_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.fixed_point_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.balanced_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.a098482_alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.fixed_point_count_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.series_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.series_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.coeff_a098482' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Domino.fixed_point_count_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.balanced_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.tiles_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.dyadic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.count_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.prefix_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.box_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A382822.Density.fixed_point_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.sequence_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.multiplier_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.multiplier_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.multiplier_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyDivision.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.recurrence' depends on axioms: [propext, Quot.sound]
+'A372983.unique' depends on axioms: [propext, Quot.sound]
+'A372983.lift_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.repeat_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.row_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.boundary_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.boundary_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.integer_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.real_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.no_record_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A372983.record_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+A382822.one_based_permutation : Set.BijOn A382822.oeis {n | 1 ≤ n} {x | 1 ≤ x}
+A382822.every_run_length {b : ℕ → ℕ} (h : A382822.Rule b) (L : ℕ) (hL : 0 < L) :
+  ∃ i, b i % 2 = 1 ∧ b (i + 1) = 2 ^ L ∧ (∀ j < L, b (i + 1 + j) % 2 = 0) ∧ b (i + 1 + L) % 2 = 1
+A382822.Blocks.even_fixed {x : ℕ} (hp : 0 < x) (he : x % 2 = 0) :
+  A382822.oeis x = x ↔ x % 3 ≠ 0 ∧ A382822.Blocks.ord x + A382822.Blocks.wt x = 2 + A382822.Blocks.wt (x / 3)
+A382822.Domino.fixed_point_count_series {P : PowerSeries ℤ} (h : A382822.Domino.IsA098482 P) (N : ℕ) (hN : 3 ≤ N) :
+  2 * ↑(A382822.Domino.fixedBelow N) = (PowerSeries.coeff (N - 1)) P + 2 * (PowerSeries.coeff (N - 2)) P + 5
+A382822.Density.fixed_point_asymptotic :
+  Filter.Tendsto (fun X => ↑{i ∈ Finset.Icc 1 ⌊X⌋₊ | A382822.oeis i = i}.card * √(6 * Real.pi * Real.logb 2 X) / X)
+    Filter.atTop (nhds 1)
+GreedyDivision.coverage {B : ℕ} {F a : ℕ → ℕ} (g : GreedyDivision.Homogeneous B F) (h : GreedyDivision.Rule B F a) :
+  GreedyDivision.Covers a ↔ ¬GreedyDivision.Obstruction B F
+GreedyDivision.main (B d : ℕ) (hb : 2 ≤ B) (hd : 0 < d) :
+  Set.BijOn (GreedyDivision.sequence hb fun t => d * t) Set.univ {x | 0 < x} ↔
+    B < d ∧ ¬∃ r s, 0 < r ∧ 0 < s ∧ d ^ r = B ^ s
+A372983.integer_bounds (n : ℕ) (h : 1 ≤ n) : n.sqrt ≤ A372983.a n + 2 ∧ A372983.a n ≤ n.sqrt + 4
+A372983.asymptotic : Filter.Tendsto (fun n => ↑(A372983.a n) / √↑n) Filter.atTop (nhds 1)
+A372983.record_step (n : ℕ) (hn : 3 < n) (h : ∀ (k : ℕ), 1 ≤ k → k < n → A372983.a k < A372983.a n) :
+  ∃ i, 1 ≤ i ∧ i < n ∧ A372983.a n = A372983.a i + 1 ∧ ∀ (k : ℕ), 1 ≤ k → k < n → A372983.a k ≤ A372983.a i
+replaying IntegerSequences
+replaying A372983Main
+replaying A372983Rows
+replaying A372983Core
+replaying GreedyDivision
+replaying A382822Limit
+replaying A382822Interval
+replaying A382822Prefix
+replaying A382822Dyadic
+replaying A382822Scale
+replaying A382822Wallis
+replaying A382822Walk
+replaying A382822Series
+replaying A382822Domino
+replaying A382822Blocks
+replaying A382822Family
+replaying A382822
