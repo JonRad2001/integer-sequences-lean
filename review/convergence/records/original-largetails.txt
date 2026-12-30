@@ -1,0 +1,5 @@
+checked starts 15552 max stages 9 max events 48
+
+real	0m1.034s
+user	0m0.000s
+sys	0m0.015s

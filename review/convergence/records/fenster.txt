@@ -1,0 +1,10 @@
+m0 600 amp 0.5 laeufe 20000 offen 0 max log(n/N) 0.223 Ereignisse 38092899 Kontakte 314743 groesster Anstieg F*sqrt(n) 0.128 Endverlaeufe 3411 3739 2547 3355 1953 767 241 3987
+m0 600 amp 3 laeufe 20000 offen 0 max log(n/N) 0.466 Ereignisse 251425779 Kontakte 458823 groesster Anstieg F*sqrt(n) 2.128 Endverlaeufe 3783 3840 2737 3041 1980 718 251 3650
+m0 600 amp 20 laeufe 6000 offen 0 max log(n/N) 0.461 Ereignisse 593086518 Kontakte 188734 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 1069 1160 790 933 661 238 74 1075
+m0 600 amp 3 laeufe 20000 offen 0 max log(n/N) 0.496 Ereignisse 159079745 Kontakte 1348973 groesster Anstieg F*sqrt(n) 8.393 Endverlaeufe 3739 3880 2597 3127 2186 674 165 3632
+m0 5000 amp 1 laeufe 3000 offen 0 max log(n/N) 0.322 Ereignisse 100061775 Kontakte 64132 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 542 607 397 439 367 100 42 506
+m0 5000 amp 4 laeufe 3000 offen 0 max log(n/N) 0.451 Ereignisse 423297429 Kontakte 78114 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 536 549 394 424 378 114 38 567
+m0 5000 amp 3 laeufe 3000 offen 0 max log(n/N) 0.487 Ereignisse 199399785 Kontakte 283840 groesster Anstieg F*sqrt(n) 2.285 Endverlaeufe 505 550 381 455 355 130 38 586
+m0 50000 amp 3 laeufe 300 offen 0 max log(n/N) 0.436 Ereignisse 309569732 Kontakte 8225 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 51 61 34 61 25 11 2 55
+m0 50000 amp 1 laeufe 300 offen 0 max log(n/N) 0.342 Ereignisse 50561119 Kontakte 23250 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 60 60 31 46 34 12 5 52
+m0 50000 amp 0.4 laeufe 300 offen 0 max log(n/N) 0.131 Ereignisse 33514367 Kontakte 5842 groesster Anstieg F*sqrt(n) 0.000 Endverlaeufe 54 53 37 44 36 18 3 55

@@ -1,0 +1,11 @@
+level 0 checked 640 passed 341
+level 1 checked 1196 passed 507
+level 2 checked 2756 passed 1409
+level 3 checked 5388 passed 3518
+level 4 checked 7480 passed 5628
+level 5 checked 7408 passed 5771
+level 6 checked 6548 passed 5981
+level 7 checked 2268 passed 2268
+fast 8955027 slow 37736561 unmet 0 inverted 0
+least scaled margin 6145492014
+exit 0

@@ -1,0 +1,48 @@
+name: Check convergence computations
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [crossings, tails, rotation, small]
+    defaults:
+      run:
+        working-directory: tests/convergence
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Enclose all transitions between contacts
+        if: matrix.part == 'crossings'
+        run: |
+          clang -std=c99 -O3 -Wall -Wextra -ftrapv -fno-math-errno test372983Crossings.c -o crossings
+          ./crossings | tee out.txt
+          grep -qx 'level 7 checked 2268 passed 2268' out.txt
+          grep -qx 'least scaled margin 6145492014' out.txt
+      - name: Exhaust the bounded end states
+        if: matrix.part == 'tails'
+        run: |
+          cc -std=c99 -O3 -Wall -Wextra test372983Tails.c -o tails
+          ./tails | tee out.txt
+          grep -q '^Verified 22188041 starts' out.txt
+      - name: Event sequences near an alternating pattern
+        if: matrix.part == 'rotation'
+        run: |
+          python3 -B test372983Rotation.py
+          python3 -B verify372983Rotation.py
+      - name: Remaining finite checks
+        if: matrix.part == 'small'
+        run: |
+          python3 -B test372983Quarter.py
+          python3 -B test372983LargeTails.py
+          cc -std=c99 -O3 check372983Tails.c -o check372983Tails
+          python3 -B verify372983Tails.py
+          python3 -B verify372983Crossings.py

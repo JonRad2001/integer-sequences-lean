@@ -7,3 +7,5 @@ __pycache__/
 tests/cache/
 *.log
 .DS_Store
+review/convergence/bau/
+review/convergence/tmp/

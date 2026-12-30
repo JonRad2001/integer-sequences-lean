@@ -1,0 +1,8 @@
+(1, 1, 1) untere Schranke zuletzt verletzt bei None | obere zuletzt bei None | Beispiel n, f(n): None
+(1, 1, 5) untere Schranke zuletzt verletzt bei None | obere zuletzt bei 63 | Beispiel n, f(n): (63, 13)
+(1, 1, 2) untere Schranke zuletzt verletzt bei None | obere zuletzt bei None | Beispiel n, f(n): None
+(1, 1, 11) untere Schranke zuletzt verletzt bei 104 | obere zuletzt bei 107 | Beispiel n, f(n): (107, 15)
+(1, 5, 5) untere Schranke zuletzt verletzt bei None | obere zuletzt bei 10 | Beispiel n, f(n): (10, 8)
+(1, 7, 8) untere Schranke zuletzt verletzt bei None | obere zuletzt bei 17 | Beispiel n, f(n): (17, 9)
+(1, 2, 8) untere Schranke zuletzt verletzt bei None | obere zuletzt bei 44 | Beispiel n, f(n): (44, 11)
+(4, 4, 5) untere Schranke zuletzt verletzt bei 102 | obere zuletzt bei 105 | Beispiel n, f(n): (105, 15)

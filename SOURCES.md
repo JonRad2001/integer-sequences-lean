@@ -1,6 +1,6 @@
 # Questions, prior work and contributions
 
-Literature and repository checks for the initial release were made on 29 December 2026. A successful Lean check establishes a proof of the formal statement. The correspondence with the source and the assessment of priority require separate arguments.
+Literature and repository checks were made on 29 and 30 December 2026. A successful Lean check establishes a proof of the formal statement. The correspondence with the source and the assessment of priority require separate arguments.
 
 ## A382822
 
@@ -37,7 +37,9 @@ The two questions above concern $(1,2,4)$ alone. We asked what survives under ch
 
 * A. Cima, A. Gasull and V. Mañosa, [Dynamics of the third order Lyness' difference equation](https://arxiv.org/abs/math/0612407), §1.2. The autonomous real recurrence has a related invariant. [GeneralEnergy](A372983GeneralEnergy.lean) uses an increment estimate for a varying parameter with integer rounding. The floor and the index dependence are essential differences.
 * The arbitrary-start theorem quantifies over functions taking values in the natural numbers, including zero, with the displayed recurrence at every index starting at four. The eight-tail result instead needs positive starting values and the stated inequalities. The proof gives a specific [outside example](A372983Extended.lean) showing why the number 551 cannot be used for every triple.
-* Searches for the extension included the three sequence identifiers, nonautonomous and rounded Lyness recurrences, the normalized error, growth order, and other initial conditions. We checked indexed sources up to 29 December 2026. A search result for a program computing terms alone would not resolve the infinite statements.
+* The theorem for all starts in [Convergence](docs/Convergence.md) goes beyond the Lean proofs. Its evidence is the written argument, the finite computations in [tests/convergence](tests/convergence) and the [review](review/convergence/Report.de.md).
+* B. Grammaticos, A. Ramani and R. Willox, [arXiv:2603.24871](https://arxiv.org/abs/2603.24871), study integrable nonautonomous forms of Lyness mappings. Rounding and growth do not occur there. It is listed as background.
+* Searches for the extension included the three sequence identifiers, nonautonomous and rounded Lyness recurrences, the normalized error, growth order, and other initial conditions. We checked indexed sources up to 30 December 2026. The search did not cover zbMATH or MathSciNet. A search result for a program computing terms alone would not resolve the infinite statements.
 
 ## Search limits
 
@@ -48,7 +50,7 @@ Direct Google Scholar searches were blocked. Indexes have coverage and timing ga
 ## Contributions
 
 * **Jonathan Radeck** initiated and funded the project and chose to run several AI systems in parallel. He changed the selection criterion from prize value to independently checkable progress on published questions. He required searches for earlier answers and counterexamples, independent criticism, complete Lean proofs and an explicit separation of proof checking from scientific priority. He approved public release and is the maintainer under [JonRad2001](https://github.com/JonRad2001).
-* **OpenAI Codex (GPT-6.3 Astra)** coordinated the technical work, derived the greedy-sequence results, the original record and growth bounds, the initial eight-tail description and the unrestricted square-root bounds, and wrote the corresponding proofs and tests. Codex also assembled the releases, reviewed sources and repeated the formal checks.
-* **Claude Opus** agents independently checked the greedy rules and the fixed-point results, provided alternative arguments and identified related literature. In the extension Claude widened the starting class, gave a counterexample to an overbroad draft statement and developed the Lean proofs of the distribution laws and moments in the `A372983.Distribution` namespace.
+* **OpenAI Codex (GPT-6.3 Astra)** coordinated the technical work, derived the greedy-sequence results, the original record and growth bounds, the initial eight-tail description, the unrestricted square-root bounds and the convergence proof for all starts, and wrote the corresponding proofs and tests. Codex also assembled the releases, reviewed sources and repeated the formal checks.
+* **Claude Opus** agents independently checked the greedy rules and the fixed-point results, provided alternative arguments and identified related literature. In the extension Claude widened the starting class, gave a counterexample to an overbroad draft statement and developed the Lean proofs of the distribution laws and moments in the `A372983.Distribution` namespace. For the convergence theorem a Claude agent that had no part in the proof wrote the review and its programs. Claude then made the corrections and prepared version 1.2.
 * **Gemini Neon** agents cross-checked the recurrence, record argument, arbitrary-start growth proof and sources. The mathematical cross-checks described here were carried out by AI systems.
 * The original sequences and questions are credited to the contributors named above. The human project lead does not claim to have personally derived or verified each proof by hand. No independent human peer review is claimed.

@@ -1,0 +1,10 @@
+langsam 2925 (groesste rel. Abweichung 0.00457, 32 verschiedene (P,Q)) schnell 12608 davon mehrere schnelle Plaetze 8432 (groesste |dY-eX| 0.00119) uebersprungen 4123 Resonanz 344 Verstoesse 0
+langsam 2906 (groesste rel. Abweichung 0.00455, 31 verschiedene (P,Q)) schnell 12705 davon mehrere schnelle Plaetze 8493 (groesste |dY-eX| 0.00142) uebersprungen 4051 Resonanz 338 Verstoesse 0
+langsam 2790 (groesste rel. Abweichung 0.00442, 27 verschiedene (P,Q)) schnell 12756 davon mehrere schnelle Plaetze 8538 (groesste |dY-eX| 0.00114) uebersprungen 4082 Resonanz 372 Verstoesse 0
+langsam 2878 (groesste rel. Abweichung 0.00446, 27 verschiedene (P,Q)) schnell 12728 davon mehrere schnelle Plaetze 8480 (groesste |dY-eX| 0.00115) uebersprungen 4050 Resonanz 344 Verstoesse 0
+langsam 2858 (groesste rel. Abweichung 0.00436, 27 verschiedene (P,Q)) schnell 12802 davon mehrere schnelle Plaetze 8557 (groesste |dY-eX| 0.00132) uebersprungen 3995 Resonanz 345 Verstoesse 0
+langsam 3009 (groesste rel. Abweichung 0.00453, 23 verschiedene (P,Q)) schnell 12723 davon mehrere schnelle Plaetze 8443 (groesste |dY-eX| 0.00133) uebersprungen 3912 Resonanz 356 Verstoesse 0
+langsam 2852 (groesste rel. Abweichung 0.00432, 30 verschiedene (P,Q)) schnell 12824 davon mehrere schnelle Plaetze 8612 (groesste |dY-eX| 0.00125) uebersprungen 3969 Resonanz 355 Verstoesse 0
+langsam 2926 (groesste rel. Abweichung 0.00430, 33 verschiedene (P,Q)) schnell 12568 davon mehrere schnelle Plaetze 8365 (groesste |dY-eX| 0.00127) uebersprungen 4138 Resonanz 368 Verstoesse 0
+langsam 2975 (groesste rel. Abweichung 0.00428, 28 verschiedene (P,Q)) schnell 12658 davon mehrere schnelle Plaetze 8413 (groesste |dY-eX| 0.00119) uebersprungen 4024 Resonanz 343 Verstoesse 0
+langsam 2931 (groesste rel. Abweichung 0.00444, 28 verschiedene (P,Q)) schnell 12611 davon mehrere schnelle Plaetze 8413 (groesste |dY-eX| 0.00124) uebersprungen 4133 Resonanz 325 Verstoesse 0

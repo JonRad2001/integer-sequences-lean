@@ -1,0 +1,7 @@
+Verified 22188041 starts, 266256492 half-steps, 6749961411 events. Maximum at a boundary 283.
+
+real	2m53.711s
+user	0m0.000s
+sys	0m0.031s
+All eight known starts produce the eight distinct periodic states.
+1568 transitions agree with the independent original recurrence.

@@ -1,0 +1,7 @@
+theta 2.0000 z -0.70711:  0.009000  0.001367 (Faktor 6.59)  0.000947 (Faktor 1.44)  0.000260 (Faktor 3.64)  0.000051 (Faktor 5.11)  0.000025 (Faktor 2.03)
+theta 3.0000 z -1.15470:  0.000000  0.001200  0.000707 (Faktor 1.70)  0.000163 (Faktor 4.34)  0.000072 (Faktor 2.27)  0.000021 (Faktor 3.35)
+theta 1.5000 z -0.40825:  0.007333  0.001633 (Faktor 4.49)  0.000747 (Faktor 2.19)  0.000144 (Faktor 5.17)  0.000087 (Faktor 1.66)  0.000026 (Faktor 3.35)
+theta 1.3333 z -0.28868:  0.006000  0.000967 (Faktor 6.21)  0.000387 (Faktor 2.50)  0.000161 (Faktor 2.41)  0.000041 (Faktor 3.92)  0.000010 (Faktor 4.12)
+theta 2.5000 z -0.94868:  0.005333  0.001500 (Faktor 3.56)  0.000487 (Faktor 3.08)  0.000097 (Faktor 5.02)  0.000048 (Faktor 2.04)  0.000006 (Faktor 8.15)
+theta 1.6667 z -0.51640:  0.005667  0.001467 (Faktor 3.86)  0.000437 (Faktor 3.36)  0.000130 (Faktor 3.37)  0.000052 (Faktor 2.51)  0.000017 (Faktor 3.08)
+Erwartet bei Verschiebung ~ m^(-1/2): Faktor 3.16 je Zehnerstufe

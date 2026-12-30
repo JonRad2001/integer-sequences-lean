@@ -1,0 +1,9 @@
+art 1: geprueft 60000, Abweichungen 0, laengster Weg 0
+art 1: geprueft 60000, Abweichungen 0, laengster Weg 0
+art 1: geprueft 60000, Abweichungen 0, laengster Weg 0
+art 2: geprueft 20000, Abweichungen 0, laengster Weg 4
+art 2: geprueft 20000, Abweichungen 0, laengster Weg 4
+art 2: geprueft 20000, Abweichungen 0, laengster Weg 4
+art 3: geprueft 60000, Abweichungen 0, laengster Weg 9 53351 6586 41 12 1 3 1 2 3
+art 3: geprueft 60000, Abweichungen 0, laengster Weg 9 53206 6722 38 17 10 3 1 1 2
+art 3: geprueft 60000, Abweichungen 0, laengster Weg 8 53389 6547 40 10 5 2 3 4 0

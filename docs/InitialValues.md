@@ -29,7 +29,7 @@ The [preliminary power bound](../A372983PowerDegree.lean) gives $i<T b_i^{12}$ f
 
 [OrderRecord](../A372983OrderRecord.lean) packages the quantitative estimates on a backward interval ending at $N$. The [three-point](../A372983OrderTriple.lean), [two-point](../A372983OrderPair.lean) and [propagation](../A372983OrderSpread.lean) arguments force three low entries in positions of one parity modulo six. [OrderApproach](../A372983OrderApproach.lean) rules out this configuration using the bound on [long constant patterns](../A372983OrderPlateau.lean). This contradicts the choice of $N$. The quadratic lower bound on $b$ and the product inequality yield both sides of the estimate on $a$. The formal proof uses integer inequalities throughout this descent.
 
-For arbitrary triples the estimate leaves open whether $a_n/\sqrt n$ always converges to one. The quantifiers cannot be exchanged even for positive triples. Given any proposed common starting index, [a triple of the form $(1,L,1)$](../A372983Criteria.lean) violates each of the two additive bounds below at some later index.
+The estimate alone does not show that $a_n/\sqrt n$ converges to one. A separate [written proof](Convergence.md) shows this for every triple. It uses finite exact computations and is not formalized in Lean. The quantifiers cannot be exchanged even for positive triples. Given any proposed common starting index, [a triple of the form $(1,L,1)$](../A372983Criteria.lean) violates each of the two additive bounds below at some later index.
 
 ## 2. A class with eight tails
 
@@ -39,7 +39,7 @@ $$
 \min(x,z)\le 11 y,\qquad y\le 7xz.
 $$
 
-This includes every positive nondecreasing or nonincreasing triple. It is a sufficient condition. We do not claim it is necessary.
+This includes every positive nondecreasing or nonincreasing triple. It is a sufficient condition for the uniform thresholds below. Without it the same eight tails occur, by the [written proof for arbitrary starts](Convergence.md), but the index at which they begin has no common bound.
 
 For all these triples the following thresholds are optimal simultaneously in the sense that each is the earliest index valid uniformly over the class.
 

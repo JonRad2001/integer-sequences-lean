@@ -1,0 +1,3 @@
+192 regular windows checked
+10752 events [((False, -2), 152), ((False, -1), 7096), ((True, 0), 3504)]
+exit 0

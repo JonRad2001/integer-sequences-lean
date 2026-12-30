@@ -1,0 +1,4 @@
+Ordinary iteration and block skipping agree over 486000 positions.
+Local active-slot rates checked 591 return types [(1, 0), (1, 1), (2, 1), (3, 2), (3, 4), (4, 3), (4, 5), (5, 4), (6, 5), (7, 6)] largest relative discrepancy 0.001537
+Direct contact transitions 160 largest final/initial ratio 0.936902
+exit 0

@@ -1,0 +1,12 @@
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.5416, kleinster Verlust/Schranke 3.250, groesstes (c-a)/(a-d) 0.3207
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.6008, kleinster Verlust/Schranke 3.605, groesstes (c-a)/(a-d) 0.3019
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.6106, kleinster Verlust/Schranke 3.772, groesstes (c-a)/(a-d) 0.2924
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.5516, kleinster Verlust/Schranke 3.310, groesstes (c-a)/(a-d) 0.3188
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.5898, kleinster Verlust/Schranke 3.539, groesstes (c-a)/(a-d) 0.3059
+art 0 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 0.5535, kleinster Verlust/Schranke 3.321, groesstes (c-a)/(a-d) 0.3166
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.3034, kleinster Verlust/Schranke 2.303
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.2330, kleinster Verlust/Schranke 2.233
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.2719, kleinster Verlust/Schranke 2.272
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.2699, kleinster Verlust/Schranke 2.270
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.2074, kleinster Verlust/Schranke 2.207
+art 1 Basis 200000: 200 Uebergaenge, ohne Ende 0, kleinster Verlust/(|a|g) 2.2519, kleinster Verlust/Schranke 2.252

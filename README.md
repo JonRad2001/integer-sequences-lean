@@ -4,7 +4,7 @@
 
 A greedy sequence has a step that can return a number without checking whether it appeared before. Why does it never repeat a value? A different recurrence starts by jumping from 2 to 4. Can a record ever skip another integer?
 
-This repository gives machine-checked answers to questions in two entries of the On-Line Encyclopedia of Integer Sequences. The [sources and priority notes](SOURCES.md) distinguish the original questions, related results and the claims proved here. The proofs are independent of the numerical tests.
+This repository gives machine-checked answers to questions in two entries of the On-Line Encyclopedia of Integer Sequences. One [further theorem](docs/Convergence.md) about arbitrary starting values rests on a written proof and is marked as such. The [sources and priority notes](SOURCES.md) distinguish the original questions, related results and the claims proved here. The Lean proofs are independent of the numerical tests.
 
 ## A382822. A permutation with arbitrarily long even runs
 
@@ -58,11 +58,13 @@ The lower bound is attained at $(43+24k)^2$ and the upper bound at $(29+24k)^2-1
 
 ### Other starting values
 
-The same rule can start at **any three nonnegative integers**. Every such sequence has [square-root order](A372983OrderMain.lean). For some $C\ge1$ depending on the starting values, $\sqrt n/C\le a(n)\le C\sqrt n$ for all sufficiently large $n$. The sharper limiting ratio for arbitrary triples is a separate question.
+The same rule can start at **any three nonnegative integers**. Every such sequence has [square-root order](A372983OrderMain.lean). For some $C\ge1$ depending on the starting values, $\sqrt n/C\le a(n)\le C\sqrt n$ for all sufficiently large $n$. This part is checked in Lean.
 
-Suppose the first three values $x,y,z$ are positive and $\min(x,z)\le 11y$ and $y\le 7xz$. From index 551 there are **exactly eight different possible tails**. There are still at least nine at index 550. The eight tails give just [four limiting error distributions](A372983Four.lean). For the original sequence the proportion of indices up to $N$ with $a(n)=\lfloor\sqrt n\rfloor$ tends to $25/96$.
+More is true. **For every start $a(n)/\sqrt n\to1$, and every such sequence ends in one of exactly eight tails.** The [proof guide](docs/Convergence.md) explains the argument. This theorem has a written proof with finite exact computations. It is not formalized in Lean. An [independent AI review](review/convergence/Report.de.md) with its own programs found no gap, and no human specialist has refereed it yet.
 
-[Proof guide, representative triples, sharp thresholds and distributions](docs/InitialValues.md) · [Uniform estimates](A372983Extended.lean) · [Distributional error bound](A372983CDF.lean) · [Moments](A372983Moments.lean)
+Lean also checks a version with a uniform starting index. Suppose the first three values $x,y,z$ are positive and $\min(x,z)\le 11y$ and $y\le 7xz$. From index 551 there are **exactly eight different possible tails**. There are still at least nine at index 550. The eight tails give just [four limiting error distributions](A372983Four.lean). For the original sequence the proportion of indices up to $N$ with $a(n)=\lfloor\sqrt n\rfloor$ tends to $25/96$.
+
+[Guide to the Lean proofs, representative triples, sharp thresholds and distributions](docs/InitialValues.md) · [Uniform estimates](A372983Extended.lean) · [Distributional error bound](A372983CDF.lean) · [Moments](A372983Moments.lean)
 
 ## Reproduce the proofs
 
@@ -88,6 +90,8 @@ python3 -B tests/test372983Families.py
 python3 -B tests/test372983Power.py
 python3 -B tests/test372983SquareOrder.py
 ```
+
+The finite computations behind the convergence theorem are [listed separately](docs/Convergence.md#run-the-finite-parts) and run in their own [workflow](.github/workflows/convergence.yml).
 
 The [recorded results](provenance/numerical-tests.txt) include the first two million terms of each recurrence, 760 parameter pairs, exact counting checks up to $N=256$, all eight tail labels and 4,500 prescribed local windows.
 
